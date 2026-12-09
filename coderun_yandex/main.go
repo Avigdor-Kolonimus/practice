@@ -1490,4 +1490,10 @@ func main() {
 
 	fmt.Println("KoderunDecoratesTheChristmasTree - 2026-winter problem 1")
 	wn2026.KoderunDecoratesTheChristmasTree()
+
+	fmt.Println("KoderunAndIceSculptureExhibition - 2026-winter problem 2")
+	// wn2026.KoderunAndIceSculptureExhibition()
+
+	fmt.Println("KoderunPassesTheHighway - 2026-winter problem 3")
+	wn2026.KoderunPassesTheHighway()
 }
