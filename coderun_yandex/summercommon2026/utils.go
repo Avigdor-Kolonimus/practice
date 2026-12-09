@@ -17,13 +17,6 @@ func NewFastScanner() *FastScanner {
 	}
 }
 
-// Refill the buffer. Returns false on EOF.
-func (fs *FastScanner) refill() bool {
-	fs.n, _ = os.Stdin.Read(fs.buf)
-	fs.idx = 0
-	return fs.n > 0
-}
-
 func (fs *FastScanner) NextInt() int {
 	for {
 		if fs.idx >= fs.n {
