@@ -31,6 +31,7 @@ import (
 	sc2026 "coderun_yandex/summercommon2026"
 	sda2024 "coderun_yandex/summerdataanalytics2024"
 	sml2024 "coderun_yandex/summerml2024"
+	wn2026 "coderun_yandex/winter2026"
 	yi "coderun_yandex/yandexinterview"
 )
 
@@ -1486,4 +1487,19 @@ func main() {
 
 	fmt.Println("CompressionMedal - 2024-summer-ml problem 25")
 	sml2024.CompressionMedal()
+
+	fmt.Println("KoderunDecoratesTheChristmasTree - 2026-winter problem 1")
+	wn2026.KoderunDecoratesTheChristmasTree()
+
+	fmt.Println("KoderunAndIceSculptureExhibition - 2026-winter problem 2")
+	// wn2026.KoderunAndIceSculptureExhibition()
+
+	fmt.Println("KoderunPassesTheHighway - 2026-winter problem 3")
+	// wn2026.KoderunPassesTheHighway()
+
+	fmt.Println("KoderunAndTheWinterFestival - 2026-winter problem 4")
+	// wn2026.KoderunAndTheWinterFestival()
+
+	fmt.Println("KoderunAndSnowClassics - 2026-winter problem 5")
+	// wn2026.KoderunAndSnowClassics()
 }
