@@ -1499,4 +1499,7 @@ func main() {
 
 	fmt.Println("KoderunAndTheWinterFestival - 2026-winter problem 4")
 	// wn2026.KoderunAndTheWinterFestival()
+
+	fmt.Println("KoderunAndSnowClassics - 2026-winter problem 5")
+	// wn2026.KoderunAndSnowClassics()
 }
