@@ -1502,4 +1502,13 @@ func main() {
 
 	fmt.Println("KoderunAndSnowClassics - 2026-winter problem 5")
 	// wn2026.KoderunAndSnowClassics()
+
+	fmt.Println("KoderunAtTheWeatherStation - 2026-winter problem 6")
+	// wn2026.KoderunAtTheWeatherStation()
+
+	fmt.Println("KoderunJumpsOnIceFloes - 2026-winter problem 7")
+	// wn2026.KoderunJumpsOnIceFloes()
+
+	fmt.Println("KoderunAndFriendsBuildASnowman - 2026-winter problem 8")
+	// wn2026.KoderunAndFriendsBuildASnowman()
 }
